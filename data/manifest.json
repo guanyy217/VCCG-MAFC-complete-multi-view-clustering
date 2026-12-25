@@ -11,9 +11,9 @@
   "source_mat_sha256": "814cc0e30c8b7d1b2addc76172507daac06bb2f17dbfb190c68dd691368f63f4",
   "features_sha256": "79d89adc128ac8d8896ef65b87a71a1153b7c32521173cca74f309493a7a62bf",
   "labels_sha256": "58556ee022d90cfbefb58876b00b20f04aba0a6d3ff16c49bfced2e93d3a95a9",
-  "core_sha256": "561652922fde2960fcf8ec9c55c7e439ede783c1b06bf3e826c9de99985be884",
+  "core_sha256": "d67ed1de986ff04aca2d9d997839fa6ab379d9db37b58844329e5dce1bf08cb9",
   "normalization_sha256": "54e49b93aff8f55971420796b7bddfcd30e7f960dbb35aa800f894f15dc82308",
-  "metric_sha256": "8f931df03b017a85df1f2a5cfe6646131279db7810d08bba30f059bd94913194",
+  "metric_sha256": "1efa8bb884d439c20f0d1b291dfbcb2c4b7c72803763623977de0344b3a5cc1a",
   "paper_runs": [
     {
       "run": 1,
@@ -115,5 +115,9 @@
         "Purity": 0.702597402597403
       }
     }
-  ]
+  ],
+  "archival_python_sha256_before_lf_normalization": {
+    "algo.py": "561652922fde2960fcf8ec9c55c7e439ede783c1b06bf3e826c9de99985be884",
+    "metrics.py": "8f931df03b017a85df1f2a5cfe6646131279db7810d08bba30f059bd94913194"
+  }
 }
