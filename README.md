@@ -1,5 +1,17 @@
 # VCCG-MAFC · Complete Multi-View Fuzzy Clustering
 
+## Reproduce the figures
+
+[绘图代码、数据和中文说明](figures/README.md) · [Plotting inputs and Python scripts](figures/)
+
+Use a separate Python environment for the plotting dependencies. From the repository root, run
+
+~~~bash
+python -m pip install -r figures/requirements.txt
+python figures/reproduce.py --out plots
+~~~
+
+
 **Multi-view Anchor Graph Fuzzy Clustering with View-Conditioned Common and View-Specific Graphs**
 
 The example reproduces the full-model Image Segmentation entry of the ICME 2027 manuscript. It includes 2,310 samples, seven known clusters and two frozen views of 9 and 10 features. Every sample is observed in both views. The ten original starts use one fixed configuration. The script performs both optimization passes, saves predictions and verifies four scores per start against the manuscript records.

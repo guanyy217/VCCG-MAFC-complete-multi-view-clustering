@@ -1,0 +1,9 @@
+model,view,flower,anchor_1,anchor_2
+tied,shape,blue,1,0
+tied,shape,red,0.5,0.5
+tied,color,blue,1,0
+tied,color,red,0.5,0.5
+by_view,shape,blue,1,0
+by_view,shape,red,1,0
+by_view,color,blue,1,0
+by_view,color,red,0,1
