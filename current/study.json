@@ -1,0 +1,180 @@
+{
+  "grid": [
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.001,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.1,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 1.0,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.0,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.001,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.1,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 1.0,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 10.0,
+      "beta2": 0.01,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.001,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.1,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 1.0,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 10.0,
+      "gamma": 1000.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 0.1
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 1.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 10.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 100.0
+    },
+    {
+      "alpha": 0.01,
+      "beta1": 0.01,
+      "beta2": 0.01,
+      "gamma": 10000.0
+    }
+  ],
+  "engine": {
+    "ablation_variants.py": "93d836c8d3391ebb3da73b2d13c6336924d6df6bdb2f3f2e33b1fd1f8ade1e45",
+    "algo.py": "66e45ecbe4fdd78433ca9afc0ec17236dd6c8bd7a208d8428534b60723534ee9",
+    "normalize_utils.py": "54e49b93aff8f55971420796b7bddfcd30e7f960dbb35aa800f894f15dc82308"
+  },
+  "start": {
+    "alpha": 0.01,
+    "beta1": 0.01,
+    "beta2": 0.01,
+    "gamma": 1000.0
+  },
+  "axes": {
+    "alpha": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "beta1": [
+      0.0,
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "beta2": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "gamma": [
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ]
+  },
+  "python": "3.13.9",
+  "np": "2.5.0",
+  "sklearn": "1.9.0",
+  "torch": "2.12.1+cpu",
+  "threads": 4,
+  "data": [
+    {
+      "name": "Image segmentation",
+      "n": 2310,
+      "C": 7,
+      "shapes": [
+        [
+          2310,
+          9
+        ],
+        [
+          2310,
+          10
+        ]
+      ],
+      "file": "79d89adc128ac8d8896ef65b87a71a1153b7c32521173cca74f309493a7a62bf",
+      "packet": "f9e5361055b0d9e5c1fad7f72a7ec50b15424bcd84bb633e9d16b5b014aef3bb",
+      "order": "19ecf39e2a3e6d4b2671985aede8b539fdba6fa987c72faa33d3387bfb131972",
+      "mat_sha256": "814cc0e30c8b7d1b2addc76172507daac06bb2f17dbfb190c68dd691368f63f4"
+    }
+  ]
+}

@@ -2,3 +2,4 @@
 *.npy binary
 *.npz binary
 figures/** -text
+current/** -text

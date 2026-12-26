@@ -11,12 +11,29 @@ python -m pip install -r figures/requirements.txt
 python figures/reproduce.py --out plots
 ~~~
 
+## Current manuscript · five evaluation starts
+
+[中文操作说明、参数和逐项结果](current/README.md) · [Current solver and controls](current/)
+
+Use the commands below for the Image Segmentation (IS) column of Tables 2 and 3. The bundled example covers the full model, the tied variant, crossed settings and the component and link controls. It uses the same [single public dataset](DATA.md) as the earlier release. Use a fresh Python 3.13 environment in the repository root.
+
+~~~shell
+python -m pip install -r current/requirements.txt
+python current/experiment.py fit --out demo
+python current/experiment.py score --out demo
+~~~
+
+The CPU fit uses start 0 to choose settings without class labels. The scorer evaluates starts 1 through 5 and checks 315 metric values. Under separate calibration, V and T reach **63.51 ± 2.37** and **63.31 ± 5.91** accuracy in percent. The uniform-weight and one-pass controls attain 66.94 and 67.85. See [all settings and results](current/README.md) for the limits of this comparison.
+
+## Earlier experiment · ten starts
+
+The original root-level scripts below reproduce an earlier development study. Its ten starts were selected with reference scores. Keep its settings, results and software environment separate from those used in the current tables.
 
 **Multi-view Anchor Graph Fuzzy Clustering with View-Conditioned Common and View-Specific Graphs**
 
-The example reproduces the full-model Image Segmentation entry of the ICME 2027 manuscript. It includes 2,310 samples, seven known clusters and two frozen views of 9 and 10 features. Every sample is observed in both views. The ten original starts use one fixed configuration. The script performs both optimization passes, saves predictions and verifies four scores per start against the manuscript records.
+The earlier example reproduces the historical full-model Image Segmentation entry. It includes 2,310 samples, seven known clusters and two frozen views of 9 and 10 features. Every sample is observed in both views. The ten original starts use one fixed configuration. The script performs both optimization passes, saves predictions and verifies four scores per start against the manuscript records.
 
-## Run the example
+### Run the earlier example
 
 The verified environment is Windows x64, Python 3.9.25, PyTorch 2.0.1 with CUDA 11.8, and an NVIDIA RTX 4090 Laptop GPU. Use the CPU thread setting below to match the tested preprocessing and clustering environment.
 
@@ -29,7 +46,7 @@ python reproduce.py
 
 The example is self-contained once the dependencies are installed. Optional `--runs 1` runs the first start only. To repeat a run, use `--out` with a fresh directory. Each completed run writes a prediction and a receipt. A discrepancy in any metric raises an error. A complete batch writes the ten measured rows to `folds.csv` and the means and sample standard deviations to `summary.json`. The check uses an absolute tolerance of 1e-10 on the unit scale.
 
-## Fixed Image Segmentation configuration
+### Historical Image Segmentation configuration
 
 | Setting | Value |
 |---|---:|
@@ -42,7 +59,7 @@ The example is self-contained once the dependencies are installed. Optional `--r
 
 Features are standardized per column in each view, normalized per sample and scaled to unit mean column norm. Use these values for the exact bundled case. They are recorded development settings for this dataset.
 
-## Verified results
+### Historical results
 
 | Metric | Mean ± sample SD (%) |
 |---|---:|
@@ -51,9 +68,9 @@ Features are standardized per column in each view, normalized per sample and sca
 | ARI | 55.13 ± 4.69 |
 | Purity | 68.31 ± 3.50 |
 
-The manuscript tables report ACC, NMI and ARI. Purity is also checked against the archived experimental record. During development the authors selected the ten starts using reference scores. The released training code takes only the features, known cluster count and the fixed settings, and reads labels after writing predictions.
+The earlier tables reported ACC, NMI and ARI. Purity is also checked against the archived experimental record. During development the authors selected the ten starts using reference scores. The released training code takes only the features, known cluster count and the fixed settings, and reads labels after writing predictions.
 
-## Implementation and data
+### Earlier implementation and data
 
 This Python implementation reproduces the July manuscript protocol. It restores the July objective's regularizers, including δ, and stopping criteria using the available numerical routines. It was checked against all ten Image Segmentation runs. The original July source snapshot and the later August no-L2 version are distinct implementations. This release covers the full model on the included example.
 
