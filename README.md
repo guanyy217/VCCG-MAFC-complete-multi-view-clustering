@@ -1,5 +1,7 @@
 # VCCG-MAFC · Complete Multi-View Fuzzy Clustering
 
+**[学生交接说明 · 全文重写、逐图重画和实验复核](HANDOFF.md)**
+
 ## Reproduce the figures
 
 [绘图代码、数据和中文说明](figures/README.md) · [Plotting inputs and Python scripts](figures/)
