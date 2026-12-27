@@ -27,6 +27,18 @@ python current/experiment.py score --out demo
 
 The CPU fit uses start 0 to choose settings without class labels. The scorer evaluates starts 1 through 5 and checks 315 metric values. Under separate calibration, V and T reach **63.51 ± 2.37** and **63.31 ± 5.91** accuracy in percent. The uniform-weight and one-pass controls attain 66.94 and 67.85. See [all settings and results](current/README.md) for the limits of this comparison.
 
+## Does the connection effect survive fixed weights?
+
+A later matched control in Section 4.4 fixes both sets of weights. J and L start from the same graphs and keep a copy and a multiplier per view. J can update the shared-branch connections separately. L requires identical connections across views. Both use the settings previously selected for V.
+
+~~~shell
+python current/check_fixed.py fit --out fixed-demo
+python current/check_fixed.py score --out fixed-demo
+python current/check_fixed.py summary
+~~~
+
+The first two commands use the bundled Image Segmentation features. Run the fit with a new output directory. The scorer checks 20 readouts against the stored scores and verifies that the J predictions match the original fixed-weight control. The last command analyzes [per-start scores](current/reference/fixed_weights.csv) from all eight datasets without retraining them. See [the interpretation and the ORL exception](current/README.md).
+
 ## Earlier experiment · ten starts
 
 The original root-level scripts below reproduce an earlier development study. Its ten starts were selected with reference scores. Keep its settings, results and software environment separate from those used in the current tables.
